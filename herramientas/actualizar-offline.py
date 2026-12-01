@@ -8,7 +8,7 @@ la versión de la caché, para que los navegadores descarguen la copia nueva.
 import hashlib, pathlib, re
 
 raiz = pathlib.Path(__file__).resolve().parent.parent
-carpetas = ["css", "js", "lecciones", "rituales", "imagenes", "iconos"]
+carpetas = ["css", "js", "lecciones", "rituales", "imagenes", "iconos", "ruta-tenerife"]
 archivos = ["./", "index.html", "manifest.webmanifest"]
 for c in carpetas:
     for f in sorted((raiz / c).rglob("*")):
