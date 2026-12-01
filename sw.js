@@ -1,6 +1,6 @@
 // Service worker: guarda la web en el dispositivo para poder estudiar sin conexión.
 // La lista de archivos se regenera con: python3 herramientas/actualizar-offline.py
-const VERSION = "f25322feec";
+const VERSION = "602cf5961c";
 const CACHE = `qabalah-${VERSION}`;
 const FUENTES = "qabalah-fuentes";
 const ARCHIVOS = [
@@ -222,6 +222,18 @@ const ARCHIVOS = [
   "iconos/icono-32.png",
   "iconos/icono-512.png",
   "iconos/icono.svg",
+  "ruta-tenerife/index.html",
+  "ruta-tenerife/paradas.js",
+  "ruta-tenerife/ruta.css",
+  "ruta-tenerife/ruta.js",
+  "ruta-tenerife/vendor/LICENSE-leaflet",
+  "ruta-tenerife/vendor/images/layers-2x.png",
+  "ruta-tenerife/vendor/images/layers.png",
+  "ruta-tenerife/vendor/images/marker-icon-2x.png",
+  "ruta-tenerife/vendor/images/marker-icon.png",
+  "ruta-tenerife/vendor/images/marker-shadow.png",
+  "ruta-tenerife/vendor/leaflet.css",
+  "ruta-tenerife/vendor/leaflet.js",
   "css/estilo.css?v=20",
   "js/app.js?v=20",
   "js/audio.js?v=20",
@@ -245,7 +257,7 @@ self.addEventListener("install", ev => {
 
 self.addEventListener("activate", ev => {
   ev.waitUntil((async () => {
-    for (const k of await caches.keys()) if (k !== CACHE && k !== FUENTES) await caches.delete(k);
+    for (const k of await caches.keys()) if (k !== CACHE && k !== FUENTES && k !== "qabalah-mapa") await caches.delete(k);
     await self.clients.claim();
   })());
 });
@@ -262,6 +274,18 @@ self.addEventListener("fetch", ev => {
       const guardada = await c.match(req);
       const red = fetch(req).then(r => { if (r.ok || r.type === "opaque") c.put(req, r.clone()); return r; }).catch(() => guardada);
       return guardada || red;
+    })());
+    return;
+  }
+  // Mapa de la ruta de Tenerife: guarda las teselas vistas para usarlas sin conexión.
+  if (url.hostname === "tile.openstreetmap.org") {
+    ev.respondWith((async () => {
+      const c = await caches.open("qabalah-mapa");
+      const guardada = await c.match(req);
+      if (guardada) return guardada;
+      const r = await fetch(req);
+      if (r.ok) c.put(req, r.clone());
+      return r;
     })());
     return;
   }
