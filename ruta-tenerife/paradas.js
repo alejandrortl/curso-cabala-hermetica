@@ -5,6 +5,7 @@
 window.RUTAS = [
   {
     id: "puerto",
+    pueblo: "Puerto de la Cruz",
     nombre: "Puerto de la Cruz",
     lema: "El puerto de la colonia británica y de la ciencia ilustrada. La masonería documentada está en La Orotava, a diez minutos.",
     centro: [28.4150, -16.5500], zoom: 15,
@@ -125,6 +126,7 @@ window.RUTAS = [
   },
   {
     id: "orotava",
+    pueblo: "La Orotava",
     nombre: "La Orotava masónica",
     lema: "Sigue la autoguía oficial «La masonería en La Orotava» y la ruta turística del Ayuntamiento por el casco histórico (números oficiales entre corchetes).",
     oficial: { texto: "Autoguía oficial del Ayuntamiento (PDF)", url: "https://laorotava.es/sites/default/files/documentos/esp_guia_de_la_masoneria_la_orotava.pdf" },
