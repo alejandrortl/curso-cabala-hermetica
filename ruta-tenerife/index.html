@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="vendor/leaflet.css">
-<link rel="stylesheet" href="ruta.css?v=2">
+<link rel="stylesheet" href="ruta.css?v=3">
 <link rel="icon" type="image/svg+xml" href="../iconos/icono.svg">
 <link rel="apple-touch-icon" href="../iconos/icono-180.png">
 <meta name="theme-color" content="#2d1c40">
@@ -25,6 +25,7 @@
   <div class="mapa-botones">
     <button id="btn-gps" class="btn">📍 Mi posición</button>
     <button id="btn-paseo" class="btn" aria-pressed="false">🎧 Modo paseo</button>
+    <button id="btn-editar" class="btn" aria-pressed="false">✋ Corregir puntos</button>
   </div>
   <p id="estado-gps" class="estado" role="status"></p>
 </section>
@@ -52,13 +53,19 @@
     </div>
   </div>
   <ol id="paradas" class="paradas"></ol>
+  <section id="correcciones" class="corr" hidden>
+    <h2>Puntos corregidos</h2>
+    <p>Mueve los números del mapa a su sitio. Después copia esta lista y pégala en el chat para dejarlos fijos en la web.</p>
+    <textarea id="corr-texto" rows="5" readonly></textarea>
+    <button id="btn-copiar" class="btn">Copiar lista</button>
+  </section>
   <details class="ayuda">
     <summary>Cómo funciona</summary>
     <p><strong>Mi posición</strong> muestra dónde estás y a qué distancia queda cada parada. El navegador te pedirá permiso de ubicación.</p>
     <p><strong>Modo paseo</strong> sigue tu posición y, al llegar a unos 35 metros de una parada, vibra y empieza a leerte su audioguía. La pantalla se mantiene encendida mientras está activo.</p>
     <p>Marca con el círculo de la derecha las paradas que ya has visto: pasan al final y la ruta se renumera con un camino corto por las que faltan. <strong>Reorganizar desde aquí</strong> calcula ese camino empezando donde estás. En modo paseo, cada parada se marca sola al terminar su audio.</p>
     <p>Las paradas turísticas llevan el número en dorado. Los números entre corchetes son los de la ruta oficial del Ayuntamiento de La Orotava.</p>
-    <p>Algunas coordenadas son aproximadas (lo indica la ficha). Si un punto está desplazado, colócate en la puerta, abre la parada y pulsa <strong>Fijar aquí</strong>: se guardará en este móvil.</p>
+    <p><strong>Corregir puntos</strong> te deja arrastrar los números del mapa a su sitio real; abajo aparece la lista para copiarla y mandarla. Algunas coordenadas son aproximadas (lo indica la ficha). Si un punto está desplazado, colócate en la puerta, abre la parada y pulsa <strong>Fijar aquí</strong>: se guardará en este móvil.</p>
     <p>Etiquetas: <span class="et doc">documentado</span> hay fuentes; <span class="et trad">tradición</span> lo cuenta la historia local; <span class="et simb">lectura simbólica</span> es una interpretación del curso.</p>
     <p>Sin conexión, los textos y el audio siguen funcionando. El mapa solo muestra las zonas que ya has visto con conexión.</p>
   </details>
@@ -66,7 +73,7 @@
 <footer class="pie">Mapa © colaboradores de OpenStreetMap · Voz del propio móvil · Curso personal de estudio</footer>
 
 <script src="vendor/leaflet.js"></script>
-<script src="paradas.js?v=2"></script>
-<script src="ruta.js?v=2"></script>
+<script src="paradas.js?v=3"></script>
+<script src="ruta.js?v=3"></script>
 </body>
 </html>

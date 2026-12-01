@@ -10,7 +10,7 @@ window.RUTAS = [
     centro: [28.4150, -16.5500], zoom: 15,
     paradas: [
       {
-        id: "pc-charco", nombre: "Plaza del Charco", lat: 28.41757, lon: -16.55053, etiqueta: "doc",
+        id: "pc-charco", nombre: "Plaza del Charco", lat: 28.41708, lon: -16.55084, etiqueta: "doc",
         historia: "Es el corazón del Puerto, junto al antiguo muelle de pescadores. Desde aquí salía el vino de malvasía del valle de La Orotava hacia Inglaterra y América. Ese comercio trajo a los comerciantes británicos, y con ellos sus logias, su iglesia y su cementerio.",
         mirar: "Los laureles de Indias y el muelle viejo, al norte.",
         curso: "Un puerto es una puerta: por aquí entraron las ideas ilustradas y la masonería en el norte de Tenerife. Es buen momento para recordar la lección 1: la masonería moderna es un invento británico de 1717.",
@@ -31,7 +31,7 @@ window.RUTAS = [
         leccion: [2]
       },
       {
-        id: "pc-pena", nombre: "Iglesia de la Peña de Francia", lat: 28.41678, lon: -16.54852, etiqueta: "doc",
+        id: "pc-pena", nombre: "Iglesia de la Peña de Francia", lat: 28.41693, lon: -16.54842, etiqueta: "doc",
         historia: "Es la parroquia del Puerto, del siglo diecisiete, con una torre añadida a principios del veinte. Está en la plaza de la Iglesia, junto a un jardín con una fuente.",
         mirar: "El retablo mayor dorado y la orientación de la nave.",
         curso: "Las iglesias antiguas se orientaban al este, hacia la luz que nace. Es el mismo este al que miras en la Cruz Cabalística de la lección 2.",
