@@ -68,3 +68,25 @@ a { color: var(--acento); }
   .lista-zona { grid-column: 2; overflow-y: auto; max-width: none; }
   .pie { grid-column: 2; }
 }
+.herr { display: grid; gap: 8px; margin: .4rem 0 .8rem; }
+.filtros { display: flex; gap: 6px; flex-wrap: wrap; }
+.filtros button { font: inherit; font-size: .9rem; padding: 6px 12px; min-height: 40px; border-radius: 999px; border: 1px solid var(--borde); background: var(--papel); color: var(--tinta); cursor: pointer; }
+.filtros button[aria-pressed="true"] { background: var(--acento); border-color: var(--acento); color: #fff; }
+.herr-fila { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.herr-fila .btn { box-shadow: none; font-size: .9rem; }
+.cuenta { font-size: .9rem; color: var(--suave); }
+.enlace { font: inherit; font-size: .85rem; background: none; border: 0; color: var(--acento); text-decoration: underline; cursor: pointer; padding: 8px 0; margin-left: auto; }
+.p-fila { display: flex; align-items: center; }
+.p-fila .p-cab { flex: 1; }
+.visto { flex: none; width: 34px; height: 34px; margin-right: 10px; border-radius: 50%; border: 2px solid var(--borde); background: transparent; color: #fff; font: 700 16px/1 system-ui, sans-serif; cursor: pointer; }
+.visto[aria-pressed="true"] { background: var(--doc); border-color: var(--doc); }
+.parada.vista { opacity: .72; }
+.parada.vista .num { background: var(--doc); }
+.separador { font: 600 .8rem/1.3 system-ui, sans-serif; color: var(--suave); margin-top: .6rem; }
+.num.tur { background: var(--oro); color: #1d1428; }
+.marca-n.tur { background: #d4a94a; color: #1d1428; }
+.marca-n.tur.vista, .marca-n.vista { background: #2f6b4a; color: #fff; }
+.marca-n.activa { background: #fff; color: #5b3a7a; border-color: #5b3a7a; }
+.ofi { font-size: .8rem; color: var(--suave); font-weight: 400; white-space: nowrap; }
+.et.tipo { color: var(--oro); }
+.repro[hidden] { display: none; }
