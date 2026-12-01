@@ -13,7 +13,8 @@
   let correcciones = leer("ruta-correcciones", {});
   let vistas = new Set(leer("ruta-vistas", []));
   let filtro = leer("ruta-filtro", "todo"); // todo | eso | tur
-  let desdeYo = false; // true: el orden empieza en tu posición
+  let desdeYo = false;
+  let editar = false; // los puntos se pueden arrastrar en el mapa // true: el orden empieza en tu posición
   let yo = null, vigilancia = null, paseo = false, activa = null, abierta = null, hablando = false, bloqueo = null;
   let ordenActual = [];
   const sonadas = new Set();
@@ -104,8 +105,15 @@
   function pintarMapa(ajustar) {
     capa.clearLayers();
     ordenActual.forEach(p => {
-      const m = L.marker(pos(p), { icon: icono(p), title: p.nombre, zIndexOffset: vistas.has(p.id) ? -100 : 0 }).addTo(capa);
+      const m = L.marker(pos(p), { icon: icono(p), title: p.nombre, zIndexOffset: vistas.has(p.id) ? -100 : 0, draggable: editar }).addTo(capa);
       m.on("click", () => abrir(p.id, true));
+      m.on("dragend", () => {
+        const ll = m.getLatLng();
+        correcciones[p.id] = [+ll.lat.toFixed(6), +ll.lng.toFixed(6)];
+        guardar("ruta-correcciones", correcciones);
+        estado(`«${p.nombre}» movida. Se guarda en este móvil.`);
+        pintarLista(); pintarCorrecciones();
+      });
       marcas[p.id] = m;
     });
     const pend = ordenActual.filter(p => !vistas.has(p.id)).map(pos);
@@ -343,7 +351,26 @@
     } else { mantenerPantalla(false); estado("Modo paseo desactivado."); }
   });
 
+  // ---------- Corregir puntos arrastrándolos ----------
+  function pintarCorrecciones() {
+    const ids = Object.keys(correcciones);
+    $("#correcciones").hidden = !editar;
+    $("#corr-texto").value = ids.length
+      ? ids.map(id => { const p = RUTAS.flatMap(r => r.paradas).find(x => x.id === id); return `${p ? p.nombre : id}: ${correcciones[id].join(", ")}`; }).join("\n")
+      : "Todavía no has movido ningún punto.";
+  }
+  $("#btn-editar").addEventListener("click", e => {
+    editar = !editar;
+    e.currentTarget.setAttribute("aria-pressed", editar);
+    pintarMapa(false); pintarCorrecciones();
+    estado(editar ? "Arrastra cada número hasta su sitio real. Pulsa otra vez «Corregir puntos» al terminar." : "Corrección terminada.");
+  });
+  $("#btn-copiar").addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText($("#corr-texto").value); estado("Copiado. Pégalo en el chat y lo dejo fijo para todos."); }
+    catch (e) { $("#corr-texto").select(); estado("Selecciona el texto y cópialo a mano."); }
+  });
+
   window.addEventListener("hashchange", () => { const id = location.hash.slice(1); if (id && id !== ruta.id && RUTAS.some(r => r.id === id)) cambiarRuta(id); });
 
-  pintarRutas(); reordenar(true);
+  pintarRutas(); reordenar(true); pintarCorrecciones();
 })();
