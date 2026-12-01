@@ -199,7 +199,7 @@
           ${lecciones(p) ? `<p>${lecciones(p)}</p>` : ""}
           <div class="p-acciones">
             <button class="btn" data-oir="${p.id}">▶ Escuchar</button>
-            <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=${pos(p).join(",")}&travelmode=walking">🧭 Cómo llegar</a>
+            <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(p.nombre.replace(/ \(.*\)$/, "") + ", " + (ruta.pueblo || "Tenerife"))}&travelmode=walking">🧭 Cómo llegar (Google)</a>
             <button class="btn" data-fijar="${p.id}">📌 Fijar aquí</button>
             ${correcciones[p.id] ? `<button class="btn" data-quitar="${p.id}">Quitar corrección</button>` : ""}
           </div>
