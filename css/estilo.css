@@ -383,7 +383,7 @@ button.termino:focus-visible { outline: 2px solid var(--acento); outline-offset:
 .gematria .g1 { animation-delay: .3s; } .gematria .g2 { animation-delay: 1.8s; } .gematria .g3 { animation-delay: 3.3s; }
 .con-errores td, .con-errores th { background: repeating-linear-gradient(-45deg, transparent 0 10px, rgba(210,43,32,.05) 10px 20px); }
 
-/* Lección 2: el campo de Bonacci y las dos ondas. Lección 3: girasol y Venus. Lección 4: la estrella del 26 */
+/* Lección 2: el campo de Bonacci y las dos ondas. Lección 3: girasol. Lección 4: la estrella del 26 */
 .toroide, .ondas { max-width: 440px; margin: 0 auto; display: block; }
 .toroide .campo { fill: #1d1a2b; stroke: var(--oro); stroke-width: 1.5; }
 .toroide .eje { stroke: #fff; stroke-opacity: .25; stroke-dasharray: 4 5; }
@@ -399,15 +399,10 @@ button.termino:focus-visible { outline: 2px solid var(--acento); outline-offset:
 .ondas .trans { fill: none; stroke: url(#grad-ondas); stroke-width: 3.5; }
 .ondas .desliza { animation: desliza 2.4s linear infinite; }
 @keyframes desliza { to { transform: translateX(-60px); } }
-.girasol, .venus { max-width: 400px; margin: 0 auto; display: block; }
+.girasol { max-width: 400px; margin: 0 auto; display: block; }
 .girasol .semilla { fill: var(--oro); opacity: 0; animation: aparece .3s ease var(--d) forwards; }
 .girasol .semilla.primera { fill: var(--acento); }
 .girasol .num-sem { font-size: 13px; fill: var(--acento); }
-.venus .zod { fill: none; stroke: var(--borde); stroke-width: 2; }
-.venus .tierra { fill: #2f6fd6; }
-.venus .conj { opacity: 0; animation: aparece .5s ease var(--d) forwards; }
-.venus .conj circle { fill: #e8c35a; stroke: var(--oro); stroke-width: 1.5; }
-.venus .tramo-v { stroke: var(--acento); stroke-width: 2.5; stroke-dasharray: 1; stroke-dashoffset: 1; animation: rayo .9s ease var(--d) forwards; }
 .estrella26 { max-width: 400px; margin: 0 auto; display: block; }
 .estrella26 .base { stroke: var(--borde); stroke-width: 2; }
 .estrella26 .linea26 { stroke: var(--oro); stroke-width: 5; stroke-linecap: round; opacity: 0; animation: aparece .6s ease var(--d) forwards; }
@@ -510,3 +505,30 @@ html.visor-abierto { overflow: hidden; }
 @media (max-width: 520px) { .rejilla-corte .carta-c span { display: none; } .rejilla-corte .carta-c img { width: 40px; } .rejilla-corte th { font-size: .74rem; } }
 .arbol-menores .vistas { flex-wrap: wrap; }
 @media (max-width: 520px) { .arbol-menores .vistas button { padding: .35rem .7rem; } }
+
+/* Lección 3: el reloj de Venus (js/venus.js) */
+.reloj-venus .rv { max-width: 420px; margin: 0 auto; display: block; }
+.rv .rv-zod { fill: none; stroke: var(--borde); stroke-width: 2; }
+.rv .rv-zod.fino { stroke-width: 1; }
+.rv .rv-signo { fill: var(--suave); font-size: 15px; text-anchor: middle; font-family: "Segoe UI Symbol", "Noto Sans Symbols", "DejaVu Sans", sans-serif; }
+.rv .rv-orbita { fill: none; stroke: var(--borde); stroke-width: 1.2; stroke-dasharray: 3 5; }
+.rv .rv-camino { fill: none; stroke: var(--acento); stroke-width: 2; stroke-linejoin: round; opacity: .85; }
+.rv .rv-hilo { stroke: var(--acento); stroke-width: .5; opacity: .3; }
+.rv .rv-estrella { fill: none; stroke: var(--oro); stroke-width: 2.5; stroke-linejoin: round; }
+.rv .rv-encuentro { fill: #e8c35a; stroke: var(--oro); stroke-width: 1.5; }
+.rv .rv-num { fill: var(--oro); font-size: 13px; font-weight: 600; text-anchor: middle; }
+.rv .rv-rayo { stroke: var(--oro); stroke-width: 1; stroke-dasharray: 2 4; opacity: .7; }
+.rv .rv-sol { fill: #f0b929; stroke: #fff3c4; stroke-width: 3; stroke-opacity: .6; }
+.rv .rv-tierra { fill: #2f6fd6; stroke: var(--papel); stroke-width: 1.5; }
+.rv .rv-venus { fill: #fff7e6; stroke: var(--acento); stroke-width: 2.5; }
+.rv-mandos { max-width: 30rem; margin: .6rem auto 0; font-size: .9rem; }
+.rv-vistas, .rv-tiempo { display: flex; gap: .5rem; justify-content: center; align-items: center; flex-wrap: wrap; margin-bottom: .5rem; }
+.rv-vistas .boton[aria-pressed="true"] { background: var(--acento); color: var(--papel); }
+.rv-tiempo input { flex: 1; min-width: 8rem; accent-color: var(--acento); }
+.rv-play { min-width: 7.5rem; }
+.rv-cuenta { display: flex; flex-direction: column; align-items: center; margin: .2rem 0; color: var(--suave); font-size: .85rem; text-align: center; }
+.rv-cuenta strong { color: var(--tinta); }
+.rv-paso { min-height: 4.8em; margin: .4rem 0; padding: .5rem .7rem; background: var(--papel); border-left: 3px solid var(--oro); border-radius: 4px; }
+.rv-lista { margin: .4rem 0 0; padding-left: 1.6rem; color: var(--suave); font-size: .85rem; }
+.rv-lista li.hecho { color: var(--tinta); }
+.rv-lista li.hecho::marker { color: var(--oro); font-weight: 600; }

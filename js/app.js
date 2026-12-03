@@ -93,6 +93,7 @@
     }
     app.querySelectorAll("[data-decir]").forEach(el => el.insertAdjacentHTML("afterend", " " + AUDIO.boton(el.dataset.decir, el.dataset.tr, "Escuchar")));
     MEDITACION.monta(app);
+    if (window.VENUS) VENUS.monta(app);
     interactivos();
     const animadas = [...app.querySelectorAll(".repetir")].map(b => b.closest("figure"));
     if ("IntersectionObserver" in window) {
