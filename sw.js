@@ -1,6 +1,6 @@
 // Service worker: guarda la web en el dispositivo para poder estudiar sin conexión.
 // La lista de archivos se regenera con: python3 herramientas/actualizar-offline.py
-const VERSION = "79882ed9b0";
+const VERSION = "223ab96021";
 const CACHE = `qabalah-${VERSION}`;
 const FUENTES = "qabalah-fuentes";
 const ARCHIVOS = [
@@ -196,6 +196,7 @@ const ARCHIVOS = [
   "imagenes/leccion2-hunefer-osiris.webp",
   "imagenes/leccion2-masaccio-trinidad.webp",
   "imagenes/leccion2-microcosmos.webp",
+  "imagenes/leccion2-murillo-dos-trinidades.webp",
   "imagenes/leccion2-rubliov-trinidad.webp",
   "imagenes/leccion2-sennedjem-osiris.webp",
   "imagenes/leccion2-vitruvio.webp",
