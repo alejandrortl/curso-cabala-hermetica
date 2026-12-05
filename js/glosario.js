@@ -404,6 +404,8 @@ window.GLOSARIO = [
     d: "Forma de rosquilla. Es la forma del campo de un imán, con líneas que salen de un polo y vuelven por el otro. Bonacci la usa como imagen de todo el universo." },
   { id: "antielectricidad", t: "Antielectricidad", l: 2, f: ["antielectricidad"],
     d: "En el sistema de Bonacci, el centro en reposo, sin polos, del que salen el magnetismo y la electricidad. Él lo llama también dieléctrico y lo identifica con el Padre. No es un término de la física." },
+  { id: "dielectrico", t: "Dieléctrico", l: 2, f: ["dieléctrico", "dielectricidad"],
+    d: "En física, un material aislante que no conduce la corriente pero se polariza, como el vidrio o la madera. Bonacci, siguiendo a Steinmetz y a Eric Dollard, lo convierte en el primero de tres modos del campo: la quietud, la «luz negra» de la que salen el magnetismo y la electricidad. Lo identifica con el Padre. Ese uso no es de la física." },
   { id: "trinidad", t: "Trinidad", l: 2, f: ["Trinidad", "Santísima Trinidad", "trinidades"],
     d: "Doctrina cristiana de un solo Dios en tres personas iguales: Padre, Hijo y Espíritu Santo. La fijaron los concilios de Nicea (325) y Constantinopla (381)." },
   { id: "homoousios", t: "Homooúsios", l: 2, f: ["homooúsios"],
