@@ -1,6 +1,6 @@
 // Service worker: guarda la web en el dispositivo para poder estudiar sin conexión.
 // La lista de archivos se regenera con: python3 herramientas/actualizar-offline.py
-const VERSION = "223ab96021";
+const VERSION = "0ef24c613a";
 const CACHE = `qabalah-${VERSION}`;
 const FUENTES = "qabalah-fuentes";
 const ARCHIVOS = [
@@ -204,6 +204,9 @@ const ARCHIVOS = [
   "imagenes/leccion3-arbol.webp",
   "imagenes/leccion3-durero-pentagono.webp",
   "imagenes/leccion3-kepler.webp",
+  "imagenes/leccion3-lamina-camino-sol.webp",
+  "imagenes/leccion3-lamina-cuatro-rios.webp",
+  "imagenes/leccion3-lamina-hombre-zodiacal.webp",
   "imagenes/leccion3-lbrp.webp",
   "imagenes/leccion3-leonardo-dodecaedro.webp",
   "imagenes/leccion3-mundos.webp",
@@ -218,6 +221,9 @@ const ARCHIVOS = [
   "imagenes/leccion5-sendero.webp",
   "imagenes/leccion5-serpiente.webp",
   "imagenes/leccion6-ases.webp",
+  "imagenes/leccion6-lamina-decanos.webp",
+  "imagenes/leccion6-lamina-dignidades.webp",
+  "imagenes/leccion6-lamina-gran-arbol.webp",
   "imagenes/leccion6-palos.webp",
   "iconos/icono-180.png",
   "iconos/icono-192.png",
@@ -236,16 +242,16 @@ const ARCHIVOS = [
   "ruta-tenerife/vendor/images/marker-shadow.png",
   "ruta-tenerife/vendor/leaflet.css",
   "ruta-tenerife/vendor/leaflet.js",
-  "css/estilo.css?v=21",
-  "js/app.js?v=21",
+  "css/estilo.css?v=22",
+  "js/app.js?v=22",
   "js/audio.js?v=20",
   "js/cartas-visor.js?v=20",
   "js/cartas.js?v=20",
   "js/datos.js?v=20",
   "js/glosa.js?v=20",
-  "js/glosario.js?v=21",
+  "js/glosario.js?v=22",
   "js/meditacion.js?v=20",
-  "js/venus.js?v=21"
+  "js/venus.js?v=22"
   // FIN-LISTA
 ];
 
