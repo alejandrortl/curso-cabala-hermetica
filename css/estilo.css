@@ -226,6 +226,7 @@ h2 { scroll-margin-top: 4.5rem; }
 
 /* Obras de arte de dominio público (Wikimedia Commons) */
 .figura.obra img { max-height: 80vh; width: auto; max-width: 100%; margin: 0 auto; }
+.figura.lamina img { max-height: none; width: 100%; max-width: 760px; }
 .figura.obra figcaption { text-align: left; }
 .figura.obra .credito { display: block; margin-top: .3rem; font-size: .78rem; }
 
