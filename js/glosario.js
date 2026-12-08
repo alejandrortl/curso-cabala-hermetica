@@ -640,5 +640,10 @@ window.GLOSARIO = [
   { id: "tirso", l: 3, t: "Tirso", f: ["tirso"],
     d: "Vara de Dioniso rematada en una piña y adornada con hiedra o vid." },
   { id: "kircher", l: 4, una: true, t: "Athanasius Kircher", cs: true, f: ["Kircher"],
-    d: "Jesuita alemán (1602-1680), sabio enciclopédico de Roma. En Oedipus Aegyptiacus (1652-1654) intentó explicar la sabiduría egipcia, con la Cábala y el hermetismo, antes de que se descifraran los jeroglíficos." }
+    d: "Jesuita alemán (1602-1680), sabio enciclopédico de Roma. En Oedipus Aegyptiacus (1652-1654) intentó explicar la sabiduría egipcia, con la Cábala y el hermetismo, antes de que se descifraran los jeroglíficos." },
+  // ── Lección 5: la Luna en el mito de Osiris (añadido) ──
+  { id: "mansiones-lunares", l: 5, t: "Mansiones lunares", f: ["mansiones lunares"],
+    d: "Las 27 o 28 zonas del cielo por las que pasa la Luna, una cada noche, a lo largo de su ciclo. Las usaron la astrología árabe (manāzil), la china (xiu) y la india (nakshatras)." },
+  { id: "harmajis", l: 5, una: true, t: "Harmajis", cs: true, f: ["Harmajis"],
+    d: "«Horus en el horizonte», en egipcio Hor-em-ajet: Horus como el Sol que sale cada mañana. Los griegos lo llamaron Harmachis, y la Gran Esfinge de Guiza se veneraba con este nombre." }
 ];
