@@ -704,4 +704,6 @@ window.GLOSARIO = [
     d: "Del griego aión, «era», un periodo largo. Crowley dividió la historia religiosa en tres eones: de Isis (la madre), de Osiris (el padre) y de Horus (el hijo, desde 1904). Es también el nombre del arcano XX en su Tarot Thoth." },
   { id: "joaquin-fiore", l: 5, una: true, t: "Joaquín de Fiore", cs: true, f: ["Joaquín de Fiore"],
     d: "Monje y abad italiano (h. 1135-1202) que dividió la historia en tres eras: la del Padre (el Antiguo Testamento), la del Hijo (la Iglesia) y la que había de venir, la del Espíritu Santo." },
+  { id: "nuit", l: 2, t: "Nuit", cs: true, f: ["Nuit"],
+    d: "Nombre que Crowley dio a Nut, la diosa egipcia del cielo, en El Libro de la Ley (1904). Para él es el espacio infinito, todo lo que puede existir; habla en el capítulo 1 y se «divide por amor» para crear el mundo." },
 ];
