@@ -677,5 +677,13 @@ window.GLOSARIO = [
   { id: "mansiones-lunares", l: 5, t: "Mansiones lunares", f: ["mansiones lunares"],
     d: "Las 27 o 28 zonas del cielo por las que pasa la Luna, una cada noche, a lo largo de su ciclo. Las usaron la astrología árabe (manāzil), la china (xiu) y la india (nakshatras)." },
   { id: "harmajis", l: 5, una: true, t: "Harmajis", cs: true, f: ["Harmajis"],
-    d: "«Horus en el horizonte», en egipcio Hor-em-ajet: Horus como el Sol que sale cada mañana. Los griegos lo llamaron Harmachis, y la Gran Esfinge de Guiza se veneraba con este nombre." }
+    d: "«Horus en el horizonte», en egipcio Hor-em-ajet: Horus como el Sol que sale cada mañana. Los griegos lo llamaron Harmachis, y la Gran Esfinge de Guiza se veneraba con este nombre." },
+  { id: "apocalipsis", l: 5, t: "Apocalipsis", cs: true, f: ["Apocalipsis"],
+    d: "Último libro de la Biblia cristiana, escrito hacia el año 95 por un profeta llamado Juan en la isla de Patmos: visiones llenas de símbolos. En griego, apokálypsis significa «quitar el velo», revelar; el sentido de «fin del mundo» vino después." },
+  { id: "antares", l: 5, una: true, t: "Antares", cs: true, f: ["Antares"],
+    d: "La estrella más brillante de Escorpio, roja a simple vista: una supergigante roja. Su nombre griego significa «rival de Ares» (Marte), porque compite en color con el planeta rojo." },
+  { id: "eridano", l: 5, una: true, t: "Erídano", cs: true, f: ["Erídano"],
+    d: "Constelación con forma de río, muy larga, que nace junto a Rigel, el pie de Orión, y baja hacia el sur. Los griegos la identificaban con el río Po y otros con el Nilo; en el siglo XVII se propuso llamarla Jordán." },
+  { id: "chelai", l: 5, t: "Chelai", f: ["Chelai"],
+    d: "«Las pinzas»: nombre griego antiguo de las estrellas de Libra, que eran las pinzas del Escorpión antes de que se viera en ellas una balanza. Sus nombres árabes, Zubenelgenubi y Zubeneschamali, significan «pinza del sur» y «pinza del norte»." }
 ];
