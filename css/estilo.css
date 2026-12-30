@@ -533,3 +533,44 @@ html.visor-abierto { overflow: hidden; }
 .rv-lista { margin: .4rem 0 0; padding-left: 1.6rem; color: var(--suave); font-size: .85rem; }
 .rv-lista li.hecho { color: var(--tinta); }
 .rv-lista li.hecho::marker { color: var(--oro); font-weight: 600; }
+
+/* Lecciones 9 y 10 */
+.diagrama text.simb { font-family: "Segoe UI Symbol", "Noto Sans Symbols", "DejaVu Sans", sans-serif; font-size: 34px; fill: #fff; font-weight: 400; paint-order: stroke; stroke: #000; stroke-opacity: .35; stroke-width: 2px; }
+.diagrama text.simb.osc { fill: var(--tinta); stroke: none; }
+.rueda-carta, .planetas-arbol { max-width: 560px; margin: 0 auto; }
+.planetas-arbol .hueco { fill: var(--papel); stroke: var(--borde); stroke-width: 2; }
+.planetas-arbol .nom { font-size: 17px; paint-order: stroke; stroke: var(--papel); stroke-width: 5px; }
+.rueda-carta .aro { stroke: var(--papel); stroke-width: 2; }
+.rueda-carta .aro.casa { fill: var(--fondo); stroke: var(--borde); stroke-width: 1.5; }
+.rueda-carta .aro.casa.arriba { fill: var(--oro); fill-opacity: .14; }
+.rueda-carta .centro-r { fill: var(--papel); stroke: var(--borde); stroke-width: 1.5; }
+.rueda-carta text.num-casa { font-size: 20px; fill: var(--oro); }
+.rueda-carta .hor { fill: none; stroke: var(--acento); stroke-width: 2.5; }
+.rueda-carta .planeta-c { fill: var(--papel); stroke: var(--oro); stroke-width: 2; }
+.diagrama .suave { fill: none; stroke: #4a86c8; stroke-width: 3; }
+.diagrama .duro { fill: none; stroke: #d2553d; stroke-width: 3; }
+.aspectos .orb { fill: none; stroke: var(--borde); stroke-width: 2; }
+.aspectos .radio { fill: none; stroke: var(--suave); stroke-width: 1; stroke-dasharray: 3 3; }
+.aspectos .pl { fill: var(--oro); } .aspectos .pl.b { fill: var(--acento); }
+.horizonte .cielo { fill: #5b8fd6; fill-opacity: .16; } .horizonte .suelo { fill: #8a6a3a; fill-opacity: .2; }
+.horizonte .arco { fill: none; stroke: var(--oro); stroke-width: 3; } .horizonte .arco.oculto { stroke-dasharray: 5 6; stroke-width: 2; }
+.horizonte .linea { stroke: var(--suave); stroke-width: 2; } .horizonte .sol, .lago .sol { fill: #f0b929; }
+.horizonte .pt { fill: var(--acento); } .horizonte .pt2 { fill: var(--suave); }
+.horizonte .persona circle, .horizonte .persona path { fill: none; stroke: var(--tinta); stroke-width: 3; stroke-linecap: round; }
+.lago .agua { fill: #5b8fd6; fill-opacity: .35; } .lago .glaciar { fill: #dcebf7; stroke: #8fb3d1; stroke-width: 1.5; }
+.diagrama text.osc { fill: #2a2420; }
+.lago .hielo { fill: #f2f8fd; stroke: #8fb3d1; } .lago .onda { fill: none; stroke: #4a7fc0; stroke-width: 2; } .lago .trozo { fill: #f0b929; }
+.lago[data-modo="agitado"] .m-calma, .lago[data-modo="calma"] .m-agitado { display: none; }
+.postura .cuerpo { fill: var(--acento); fill-opacity: .3; stroke: var(--acento); stroke-width: 2.5; stroke-linejoin: round; }
+.postura .brazo { fill: none; stroke: var(--acento); stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
+.postura .silla { fill: none; stroke: var(--suave); stroke-width: 6; stroke-linecap: round; } .postura .suelo-l { stroke: var(--borde); stroke-width: 3; }
+.postura .eje { stroke: var(--oro); stroke-width: 2; stroke-dasharray: 5 5; } .postura .guia { stroke: var(--suave); stroke-width: 1.2; }
+
+/* Lección 13 */
+.letras-viaje .g-e { fill: var(--oro); } .letras-viaje .g-f, .letras-viaje .g-a { fill: var(--tinta); } .letras-viaje .g-h { fill: var(--acento); }
+.letras-viaje .fila { fill: var(--fondo); stroke: var(--borde); }
+.letras-viaje .seg-c { fill: #3f9a63; } .letras-viaje .seg-d { fill: #d9a91c; } .letras-viaje .seg-n { fill: #8b8590; }
+.interactivo .letras-viaje .nodo.sel circle { stroke: none; }
+.diagrama .eje-t { stroke: var(--borde); stroke-width: 3; } .diagrama .corte-t { stroke: var(--suave); stroke-width: 1.5; stroke-dasharray: 5 5; }
+.diagrama .t-v { fill: var(--oro); } .diagrama .t-m { fill: var(--acento); }
+.diagrama text.izq.peq { text-anchor: start; }

@@ -9,10 +9,11 @@ window.CURSO = {
     { n: 6, titulo: "Los Arcanos Menores", disponible: true },
     { n: 7, titulo: "Numerología y gematría", disponible: false },
     { n: 8, titulo: "Astrología cabalística, simbolismo y religión comparada", disponible: false },
-    { n: 9, titulo: "La carta astral: cómo se construye y cómo se lee", disponible: false },
-    { n: 10, titulo: "Práctica: tarot, meditación, geometría sagrada y chakras", disponible: false },
+    { n: 9, titulo: "La carta astral: cómo se construye y cómo se lee", disponible: true },
+    { n: 10, titulo: "Práctica: tarot, meditación, geometría sagrada y chakras", disponible: true },
     { n: 11, titulo: "Alquimia y otras tradiciones herméticas", disponible: false },
-    { n: 12, titulo: "Simbolismo: cómo leer los símbolos", disponible: false }
+    { n: 12, titulo: "Simbolismo: cómo leer los símbolos", disponible: false },
+    { n: 13, titulo: "El viaje de las letras: de la Alef a Egipto", disponible: true }
   ],
 
   // Correspondencias de la Golden Dawn (sistema de la baraja Rider-Waite).
@@ -219,12 +220,29 @@ window.CURSO = {
         { texto: "Manos juntas: le Olám. Amén.", pausa: 20 },
         { texto: "Apaga la vela sofocándola, sin soplar, y deja que el incienso se consuma. Más tarde vierte el agua en una planta y tira la sal con agua corriente.", pausa: 30 },
         { texto: "La baraja ya está consagrada. Cuando puedas, anota en tu diario la fecha, la hora y cómo te has sentido.", pausa: 5 }
+      ] },
+    { id: "objeto", leccion: 10, titulo: "Un solo objeto", resumen: "Unos 10 minutos. Sentado, con un objeto sencillo delante.",
+      pasos: [
+        { texto: "Siéntate en una silla con la espalda recta y los pies apoyados en el suelo. Pon las manos sobre los muslos y deja el objeto delante de ti. Busca una postura firme y cómoda.", pausa: 30 },
+        { texto: "Respira por la nariz, a tu ritmo. No aguantes el aire. Solo nota cómo entra y cómo sale.", pausa: 55 },
+        { texto: "Si el cuerpo pide moverse, nótalo. Si algo duele, cambia de postura con calma.", pausa: 45 },
+        { texto: "Ahora mira el objeto. Su forma, su color, su borde. Solo eso.", pausa: 50 },
+        { texto: "Cierra los ojos e imagínalo delante de ti. No hace falta verlo con claridad: basta con saber que está ahí.", pausa: 60 },
+        { texto: "Seguramente ya te has ido. Es normal. Date cuenta, sin enfado, y vuelve al objeto.", pausa: 60 },
+        { texto: "Si se borra, ábrelos un momento, míralo otra vez y vuelve a cerrarlos.", pausa: 60 },
+        { texto: "Un pensamiento, una imagen, un ruido: nótalo y vuelve. Volver es el ejercicio.", pausa: 70 },
+        { texto: "Sigue un poco más, con suavidad.", pausa: 50 },
+        { texto: "Deja que la imagen se disuelva. Nota los pies en el suelo y el peso del cuerpo en la silla.", pausa: 20 },
+        { texto: "Mueve las manos y los pies, abre los ojos y mira a tu alrededor. Ahora apunta una línea en tu diario: cuántas veces te fuiste y con qué.", pausa: 10 }
       ] }
   ],
 
   // Línea del tiempo (#/cronologia): solo se muestran las entradas de lecciones ya disponibles.
   // tipo: judia | cristiana | hermetica | antigua
   cronologia: [
+    { orden: -3200, fecha: "h. 3200 a. C.", tipo: "antigua", titulo: "Primeros jeroglíficos", texto: "Egipto empieza a escribir con dibujos que valen por palabras y por sonidos.", leccion: 13 },
+    { orden: -1849, fecha: "h. 1900-1500 a. C.", tipo: "antigua", titulo: "Wadi el-Hol y Serabit el-Jadim", texto: "Las inscripciones alfabéticas más antiguas aceptadas, hechas con dibujos tomados de los jeroglíficos.", leccion: 13 },
+    { orden: -710, fecha: "h. 710 a. C.", tipo: "antigua", titulo: "Piedra de Shabaka", texto: "Conserva el relato de Ptah, que crea con el corazón y la lengua.", leccion: 13 },
     { orden: -1800, fecha: "h. 1800 a. C.", tipo: "antigua", titulo: "Escritura protosinaítica", texto: "En Egipto y el Sinaí, dibujos de jeroglíficos pasan a valer por un sonido: nace el alfabeto.", leccion: 4 },
     { orden: -1250, fecha: "h. 1250 a. C.", tipo: "antigua", titulo: "Papiro de Ani", texto: "Libro de los Muertos del escriba Ani: el peso del corazón ante Osiris.", leccion: 5 },
     { orden: -1000, fecha: "h. 1000 a. C.", tipo: "antigua", titulo: "Alfabeto fenicio y paleohebreo", texto: "22 letras, solo consonantes; de él salen el griego y el latino.", leccion: 4 },
@@ -271,6 +289,9 @@ window.CURSO = {
     { orden: 1890, fecha: "h. 1890", tipo: "hermetica", titulo: "Libro T de la Golden Dawn", texto: "El manuscrito de la orden sobre el tarot: decanatos, títulos y figuras de la corte.", leccion: 6 },
     { orden: 1908, fecha: "1908", tipo: "hermetica", titulo: "El Kybalión", texto: "Los siete principios herméticos, en clave moderna.", leccion: 2 },
     { orden: 1909, fecha: "1909", tipo: "hermetica", titulo: "Tarot Rider-Waite y Liber 777", texto: "La baraja de Waite y Pamela Colman Smith; las tablas de Crowley.", leccion: 1 },
+    { orden: 1912, fecha: "1912-1913", tipo: "hermetica", titulo: "Crowley y Mary d'Este Sturges, Book Four", texto: "Su primera parte explica la meditación con los pasos del yoga clásico.", leccion: 10 },
+    { orden: 1913, fecha: "1913", tipo: "hermetica", titulo: "Crowley, El libro de las mentiras", texto: "93 capítulos de una página, cada uno ligado al sentido cabalístico de su número.", leccion: 10 },
+    { orden: 1927, fecha: "1927-1930", tipo: "hermetica", titulo: "Evangeline Adams, Your Place in the Sun y Your Place Among the Stars", texto: "Dos manuales de astrología escritos en gran parte por Crowley como autor en la sombra, según varios estudiosos.", leccion: 9 },
     { orden: 1935, fecha: "1935", tipo: "hermetica", titulo: "Dion Fortune, La Cábala mística", texto: "El manual clásico de la Qabalah hermética.", leccion: 2 },
     { orden: 1937, fecha: "1937-1940", tipo: "hermetica", titulo: "Regardie, The Golden Dawn", texto: "Publica los rituales de la orden, entre ellos el LBRP.", leccion: 3 },
     { orden: 1941, fecha: "1941", tipo: "judia", titulo: "Scholem, Las grandes tendencias de la mística judía", texto: "Funda el estudio académico de la Cábala.", leccion: 3 },

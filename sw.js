@@ -1,6 +1,6 @@
 // Service worker: guarda la web en el dispositivo para poder estudiar sin conexión.
 // La lista de archivos se regenera con: python3 herramientas/actualizar-offline.py
-const VERSION = "2b489aa83b";
+const VERSION = "e1e260619a";
 const CACHE = `qabalah-${VERSION}`;
 const FUENTES = "qabalah-fuentes";
 const ARCHIVOS = [
@@ -19,11 +19,14 @@ const ARCHIVOS = [
   "js/meditacion.js",
   "js/venus.js",
   "lecciones/leccion-1.html",
+  "lecciones/leccion-10.html",
+  "lecciones/leccion-13.html",
   "lecciones/leccion-2.html",
   "lecciones/leccion-3.html",
   "lecciones/leccion-4.html",
   "lecciones/leccion-5.html",
   "lecciones/leccion-6.html",
+  "lecciones/leccion-9.html",
   "rituales/consagracion.html",
   "imagenes/arcanos/grandes/rws-00.webp",
   "imagenes/arcanos/grandes/rws-01.webp",
@@ -242,14 +245,14 @@ const ARCHIVOS = [
   "ruta-tenerife/vendor/images/marker-shadow.png",
   "ruta-tenerife/vendor/leaflet.css",
   "ruta-tenerife/vendor/leaflet.js",
-  "css/estilo.css?v=22",
-  "js/app.js?v=22",
+  "css/estilo.css?v=24",
+  "js/app.js?v=23",
   "js/audio.js?v=20",
   "js/cartas-visor.js?v=20",
   "js/cartas.js?v=20",
-  "js/datos.js?v=20",
+  "js/datos.js?v=24",
   "js/glosa.js?v=20",
-  "js/glosario.js?v=24",
+  "js/glosario.js?v=26",
   "js/meditacion.js?v=20",
   "js/venus.js?v=22"
   // FIN-LISTA

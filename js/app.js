@@ -50,10 +50,13 @@
       if (!r.ok) throw new Error(r.status);
       const html = await r.text();
       const hechas = guarda.leer("lecciones-hechas", []);
+      // Anterior y siguiente disponibles: puede haber lecciones intermedias sin escribir.
+      const disp = C.lecciones.filter(l => l.disponible);
+      const ant = disp.filter(l => l.n < n).pop(), sigu = disp.find(l => l.n > n);
       app.innerHTML = html + `
         <p><label><input type="checkbox" id="hecha" ${hechas.includes(n) ? "checked" : ""}> He completado esta lección</label></p>
-        <div class="navlec">${n > 1 ? `<a href="#/leccion/${n - 1}">← Lección ${n - 1}</a>` : "<span></span>"}
-        ${C.lecciones.find(l => l.n === n + 1 && l.disponible) ? `<a href="#/leccion/${n + 1}">Lección ${n + 1} →</a>` : ""}</div>`;
+        <div class="navlec">${ant ? `<a href="#/leccion/${ant.n}">← Lección ${ant.n}</a>` : "<span></span>"}
+        ${sigu ? `<a href="#/leccion/${sigu.n}">Lección ${sigu.n} →</a>` : ""}</div>`;
       document.querySelectorAll("table").forEach(t => { const d = document.createElement("div"); d.className = "tabla"; t.parentNode.insertBefore(d, t); d.appendChild(t); });
       document.getElementById("hecha").addEventListener("change", e => {
         let h = guarda.leer("lecciones-hechas", []).filter(x => x !== n);
