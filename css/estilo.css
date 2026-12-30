@@ -565,3 +565,12 @@ html.visor-abierto { overflow: hidden; }
 .postura .brazo { fill: none; stroke: var(--acento); stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
 .postura .silla { fill: none; stroke: var(--suave); stroke-width: 6; stroke-linecap: round; } .postura .suelo-l { stroke: var(--borde); stroke-width: 3; }
 .postura .eje { stroke: var(--oro); stroke-width: 2; stroke-dasharray: 5 5; } .postura .guia { stroke: var(--suave); stroke-width: 1.2; }
+
+/* Lección 13 */
+.letras-viaje .g-e { fill: var(--oro); } .letras-viaje .g-f, .letras-viaje .g-a { fill: var(--tinta); } .letras-viaje .g-h { fill: var(--acento); }
+.letras-viaje .fila { fill: var(--fondo); stroke: var(--borde); }
+.letras-viaje .seg-c { fill: #3f9a63; } .letras-viaje .seg-d { fill: #d9a91c; } .letras-viaje .seg-n { fill: #8b8590; }
+.interactivo .letras-viaje .nodo.sel circle { stroke: none; }
+.diagrama .eje-t { stroke: var(--borde); stroke-width: 3; } .diagrama .corte-t { stroke: var(--suave); stroke-width: 1.5; stroke-dasharray: 5 5; }
+.diagrama .t-v { fill: var(--oro); } .diagrama .t-m { fill: var(--acento); }
+.diagrama text.izq.peq { text-anchor: start; }

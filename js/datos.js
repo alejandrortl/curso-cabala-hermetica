@@ -12,7 +12,8 @@ window.CURSO = {
     { n: 9, titulo: "La carta astral: cómo se construye y cómo se lee", disponible: true },
     { n: 10, titulo: "Práctica: tarot, meditación, geometría sagrada y chakras", disponible: true },
     { n: 11, titulo: "Alquimia y otras tradiciones herméticas", disponible: false },
-    { n: 12, titulo: "Simbolismo: cómo leer los símbolos", disponible: false }
+    { n: 12, titulo: "Simbolismo: cómo leer los símbolos", disponible: false },
+    { n: 13, titulo: "El viaje de las letras: de la Alef a Egipto", disponible: true }
   ],
 
   // Correspondencias de la Golden Dawn (sistema de la baraja Rider-Waite).
@@ -239,6 +240,9 @@ window.CURSO = {
   // Línea del tiempo (#/cronologia): solo se muestran las entradas de lecciones ya disponibles.
   // tipo: judia | cristiana | hermetica | antigua
   cronologia: [
+    { orden: -3200, fecha: "h. 3200 a. C.", tipo: "antigua", titulo: "Primeros jeroglíficos", texto: "Egipto empieza a escribir con dibujos que valen por palabras y por sonidos.", leccion: 13 },
+    { orden: -1849, fecha: "h. 1900-1500 a. C.", tipo: "antigua", titulo: "Wadi el-Hol y Serabit el-Jadim", texto: "Las inscripciones alfabéticas más antiguas aceptadas, hechas con dibujos tomados de los jeroglíficos.", leccion: 13 },
+    { orden: -710, fecha: "h. 710 a. C.", tipo: "antigua", titulo: "Piedra de Shabaka", texto: "Conserva el relato de Ptah, que crea con el corazón y la lengua.", leccion: 13 },
     { orden: -1800, fecha: "h. 1800 a. C.", tipo: "antigua", titulo: "Escritura protosinaítica", texto: "En Egipto y el Sinaí, dibujos de jeroglíficos pasan a valer por un sonido: nace el alfabeto.", leccion: 4 },
     { orden: -1250, fecha: "h. 1250 a. C.", tipo: "antigua", titulo: "Papiro de Ani", texto: "Libro de los Muertos del escriba Ani: el peso del corazón ante Osiris.", leccion: 5 },
     { orden: -1000, fecha: "h. 1000 a. C.", tipo: "antigua", titulo: "Alfabeto fenicio y paleohebreo", texto: "22 letras, solo consonantes; de él salen el griego y el latino.", leccion: 4 },
