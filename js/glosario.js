@@ -747,6 +747,10 @@ window.GLOSARIO = [
     d: "En el yoga, la unión: el estado más alto de la meditación." },
   { id: "patanjali", l: 10, t: "Patanjali", f: ["Patanjali"],
     d: "Autor indio de los Yoga Sutras, que describen el yoga en ocho miembros o pasos." },
+  { id: "agregados", l: 10, t: "Agregados psicológicos (yoes)", f: ["agregados psicológicos", "agregados psíquicos", "agregados", "yoes"],
+    d: "En la gnosis de Samael Aun Weor, a partir de Gurdjieff: los miedos, la ira, el orgullo y demás costumbres del carácter, que actúan como muchos «yoes» distintos y envuelven la conciencia. Su cifra del 3 % libre y 97 % atrapado es doctrina, no una medida." },
+  { id: "skandhas", l: 10, t: "Skandhas (cinco agregados)", f: ["skandhas", "cinco agregados"],
+    d: "En el budismo, las cinco piezas que forman a una persona: forma, sensaciones, percepciones, formaciones mentales y conciencia. No son defectos; la enseñanza es que en ninguna hay un yo fijo." },
   { id: "libro-mentiras", l: 10, t: "El libro de las mentiras", f: ["El libro de las mentiras"],
     d: "Libro de Crowley (1913) con 93 capítulos muy breves, a modo de acertijos. El número de cada capítulo es una pista de su tema." },
   // ── Lección 13 ──

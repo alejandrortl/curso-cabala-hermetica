@@ -295,7 +295,8 @@ window.CURSO = {
     { orden: 1935, fecha: "1935", tipo: "hermetica", titulo: "Dion Fortune, La Cábala mística", texto: "El manual clásico de la Qabalah hermética.", leccion: 2 },
     { orden: 1937, fecha: "1937-1940", tipo: "hermetica", titulo: "Regardie, The Golden Dawn", texto: "Publica los rituales de la orden, entre ellos el LBRP.", leccion: 3 },
     { orden: 1941, fecha: "1941", tipo: "judia", titulo: "Scholem, Las grandes tendencias de la mística judía", texto: "Funda el estudio académico de la Cábala.", leccion: 3 },
-    { orden: 1944, fecha: "1944", tipo: "hermetica", titulo: "Crowley, El libro de Thoth", texto: "Explica su baraja, pintada por Frieda Harris; cambia el Emperador y la Estrella.", leccion: 5 }
+    { orden: 1944, fecha: "1944", tipo: "hermetica", titulo: "Crowley, El libro de Thoth", texto: "Explica su baraja, pintada por Frieda Harris; cambia el Emperador y la Estrella.", leccion: 5 },
+    { orden: 1949, fecha: "1949", tipo: "hermetica", titulo: "Ouspensky, Fragmentos de una enseñanza desconocida", texto: "Recoge la enseñanza de Gurdjieff: el ser humano no tiene un yo único, sino muchos «yoes» que se turnan.", leccion: 10 }
   ],
 
   materiales: [
