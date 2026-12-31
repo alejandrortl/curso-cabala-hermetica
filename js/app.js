@@ -273,7 +273,7 @@
     }));
   }
 
-  const TIPOS = ["Estudio", "Respuesta", "Ritual", "Meditación", "Tirada", "Sueño", "Sincronicidad", "Reflexión", "Otro"];
+  const TIPOS = ["Estudio", "Respuesta", "Ritual", "Meditación", "Gratitud", "Tirada", "Sueño", "Sincronicidad", "Reflexión", "Otro"];
   const hoy = () => { const d = new Date(); d.setMinutes(d.getMinutes() - d.getTimezoneOffset()); return d.toISOString().slice(0, 10); };
   const fechaLarga = iso => new Date(iso + "T12:00:00").toLocaleDateString("es", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
 

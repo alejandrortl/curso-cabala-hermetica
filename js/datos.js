@@ -234,6 +234,33 @@ window.CURSO = {
         { texto: "Sigue un poco más, con suavidad.", pausa: 50 },
         { texto: "Deja que la imagen se disuelva. Nota los pies en el suelo y el peso del cuerpo en la silla.", pausa: 20 },
         { texto: "Mueve las manos y los pies, abre los ojos y mira a tu alrededor. Ahora apunta una línea en tu diario: cuántas veces te fuiste y con qué.", pausa: 10 }
+      ] },
+    { id: "gracias-manana", leccion: 10, titulo: "Gracias al despertar", resumen: "Unos 5 minutos, cada mañana. En la cama o sentado, nada más despertar.",
+      pasos: [
+        { texto: "Antes de levantarte, todavía con los ojos medio cerrados, di despacio: Modé aní lefanéja, mélej jai vekayám, shehejezárta bi nishmatí bejemlá. Rabá emunatéja. Te doy las gracias porque me has devuelto el alma. Grande es tu fidelidad.", pausa: 15 },
+        { texto: "Respira tres veces, despacio. Nota el cuerpo: está aquí, ha descansado, empieza otro día.", pausa: 20 },
+        { texto: "Ahora, tres gracias por lo que ya tienes. Ponles nombre, como en Hod. La primera: algo de tu cuerpo o de tu casa. Dilo por dentro: gracias por…", pausa: 20 },
+        { texto: "La segunda: una persona. Piensa en su cara y en algo concreto que hizo por ti. Gracias, por…", pausa: 20 },
+        { texto: "La tercera: algo pequeño que vas a encontrarte hoy. El café, la luz de la ventana, una conversación. Gracias.", pausa: 20 },
+        { texto: "Imagina una esfera de luz blanca encima de tu cabeza: es Kéter. Deja que la luz baje despacio hasta el centro del pecho, a Tiféret, y que lo llene de calor.", pausa: 30 },
+        { texto: "Desde ahí, piensa en tu deseo. Una sola frase: qué quieres y por qué. Es la voluntad, Atsilut.", pausa: 25 },
+        { texto: "Ahora míralo cumplido. Dónde estás, quién está contigo, qué ves, qué oyes. Siente la alegría de que ya ha pasado.", pausa: 40 },
+        { texto: "Y da las gracias como si ya estuviera hecho. Gracias, gracias, gracias. Quédate un momento en esa sensación.", pausa: 30 },
+        { texto: "Ahora el cuarto mundo, Maljut: ¿qué paso pequeño y concreto vas a dar hoy hacia eso? Escoge uno solo.", pausa: 25 },
+        { texto: "Di por dentro: Gracias por este día. Hoy daré este paso. Abre los ojos, estírate y levántate. Si puedes, apunta en tu diario tu deseo y el paso de hoy.", pausa: 5 }
+      ] },
+    { id: "gracias-noche", leccion: 10, titulo: "Gracias antes de dormir", resumen: "Unos 6 minutos, cada noche. Acostado, con la luz apagada. Puedes dormirte al final.",
+      pasos: [
+        { texto: "Túmbate boca arriba, con los brazos a los lados. Respira despacio. Con cada salida del aire, deja que el cuerpo pese un poco más sobre la cama.", pausa: 30 },
+        { texto: "Repasa el día hacia atrás, como piden los Versos de oro: empieza por ahora mismo y retrocede hasta que te despertaste. Sin juzgar, como quien pasa las páginas de un álbum.", pausa: 60 },
+        { texto: "Ahora, tres cosas buenas de hoy. La primera, y quién te la dio. Gracias.", pausa: 20 },
+        { texto: "La segunda. Una persona, un momento, algo que salió bien. Gracias.", pausa: 20 },
+        { texto: "La tercera. Aunque sea pequeña. Gracias.", pausa: 20 },
+        { texto: "Piensa en algo que hoy salió mal. No lo tapes ni te castigues. Solo pregúntate: ¿qué aprendo de esto? Si no ves nada todavía, déjalo estar.", pausa: 30 },
+        { texto: "Vuelve a tu deseo de esta mañana. Imagina una escena corta que pasaría cuando ya se haya cumplido: alguien que te felicita, un lugar, un gesto.", pausa: 30 },
+        { texto: "Métete dentro de la escena, como si la estuvieras viviendo. Siente que ya es verdad, y da las gracias. Gracias. Gracias.", pausa: 40 },
+        { texto: "Si quieres, ponte a salvo como en la oración de la noche: a tu derecha Miguel, a tu izquierda Gabriel, delante Uriel, detrás Rafael, y sobre tu cabeza la luz.", pausa: 20 },
+        { texto: "Sigue repitiendo gracias, cada vez más despacio, y déjate llevar por el sueño. Buenas noches.", pausa: 5 }
       ] }
   ],
 
@@ -253,6 +280,7 @@ window.CURSO = {
     { orden: -300, fecha: "h. 300 a. C.", tipo: "antigua", titulo: "Euclides, Elementos", texto: "La vesica piscis, la proporción áurea y la prueba de que solo hay cinco sólidos regulares.", leccion: 3 },
     { orden: -250, fecha: "s. III-I a. C.", tipo: "judia", titulo: "Libro de Enoc", texto: "La subida del patriarca por estancias celestiales.", leccion: 2 },
     { orden: 150, fecha: "s. II-III", tipo: "hermetica", titulo: "Corpus Hermeticum", texto: "Los tratados griegos atribuidos a Hermes Trismegisto.", leccion: 1 },
+    { orden: 350, fecha: "s. IV", tipo: "hermetica", titulo: "Códices de Nag Hammadi", texto: "Entre ellos, la oración hermética de acción de gracias: «nos has dado mente, palabra y conocimiento».", leccion: 10 },
     { orden: 250, fecha: "s. III", tipo: "antigua", titulo: "Plotino", texto: "Formula la idea de emanación que heredan el hermetismo y la Cábala.", leccion: 2 },
     { orden: 400, fecha: "s. II-VI", tipo: "judia", titulo: "Séfer Yetsirá", texto: "Primera mención de las diez sefirot: «diez y no nueve, diez y no once».", leccion: 3 },
     { orden: 800, fecha: "s. VII-X", tipo: "judia", titulo: "Los masoretas de Tiberíades", texto: "Añaden a la Biblia los signos de las vocales (niqqud) y los acentos.", leccion: 4 },
@@ -275,6 +303,7 @@ window.CURSO = {
     { orden: 1525, fecha: "1525", tipo: "antigua", titulo: "Durero, Underweysung der Messung", texto: "La construcción del pentágono sobre una vesica piscis.", leccion: 3 },
     { orden: 1533, fecha: "1533", tipo: "hermetica", titulo: "Agrippa, De occulta philosophia", texto: "La gran suma de la magia renacentista; el hombre en el pentagrama.", leccion: 3 },
     { orden: 1570, fecha: "1569-1572", tipo: "judia", titulo: "Isaac Luria en Safed", texto: "Tsimtsum, rotura de los vasos, cáscaras y tikún.", leccion: 3 },
+    { orden: 1599, fecha: "1599", tipo: "judia", titulo: "Séder ha-Yom, de Moshé ben Majir", texto: "Primera aparición del Modé Aní, la frase de gracias al despertar.", leccion: 10 },
     { orden: 1596, fecha: "1596", tipo: "antigua", titulo: "Kepler, Mysterium cosmographicum", texto: "El cosmos construido con los cinco sólidos platónicos.", leccion: 3 },
     { orden: 1650, fecha: "h. 1650", tipo: "cristiana", titulo: "Tarot de Jean Noblet", texto: "La baraja completa más antigua del tipo Marsella.", leccion: 5 },
     { orden: 1652, fecha: "1652-1654", tipo: "cristiana", titulo: "Kircher, Oedipus Aegyptiacus", texto: "Su Árbol fija la disposición de senderos que usará la Golden Dawn.", leccion: 3 },
@@ -289,6 +318,7 @@ window.CURSO = {
     { orden: 1890, fecha: "h. 1890", tipo: "hermetica", titulo: "Libro T de la Golden Dawn", texto: "El manuscrito de la orden sobre el tarot: decanatos, títulos y figuras de la corte.", leccion: 6 },
     { orden: 1908, fecha: "1908", tipo: "hermetica", titulo: "El Kybalión", texto: "Los siete principios herméticos, en clave moderna.", leccion: 2 },
     { orden: 1909, fecha: "1909", tipo: "hermetica", titulo: "Tarot Rider-Waite y Liber 777", texto: "La baraja de Waite y Pamela Colman Smith; las tablas de Crowley.", leccion: 1 },
+    { orden: 1911, fecha: "1911", tipo: "hermetica", titulo: "Crowley, Liber Resh vel Helios", texto: "Cuatro saludos diarios al Sol: un gesto breve repetido cada día.", leccion: 10 },
     { orden: 1912, fecha: "1912-1913", tipo: "hermetica", titulo: "Crowley y Mary d'Este Sturges, Book Four", texto: "Su primera parte explica la meditación con los pasos del yoga clásico.", leccion: 10 },
     { orden: 1913, fecha: "1913", tipo: "hermetica", titulo: "Crowley, El libro de las mentiras", texto: "93 capítulos de una página, cada uno ligado al sentido cabalístico de su número.", leccion: 10 },
     { orden: 1927, fecha: "1927-1930", tipo: "hermetica", titulo: "Evangeline Adams, Your Place in the Sun y Your Place Among the Stars", texto: "Dos manuales de astrología escritos en gran parte por Crowley como autor en la sombra, según varios estudiosos.", leccion: 9 },
